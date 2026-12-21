@@ -54,4 +54,4 @@
 .origin-seal{z-index:1;left:8%;top:11%}
 @media(max-width:680px){.origin-art{min-height:320px}.origin-art img{width:100%;height:100%;object-position:center 70%}}
 .grove-art{opacity:1}
-.enquiries.village-background{background-image:linear-gradient(rgba(48,53,31,.72),rgba(48,53,31,.72)),url("assets/village-illustration.webp");background-position:center;background-size:cover;background-repeat:no-repeat}
+.enquiries.village-background{background-image:linear-gradient(rgba(48,53,31,.72),rgba(48,53,31,.72)),background-position:center;background-size:cover;background-repeat:no-repeat}
